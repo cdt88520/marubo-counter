@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>丸棒カウンター v2</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>丸棒カウンター v2</h1>
+  <p>撮影した静止画を使って端面マーキングができます。</p>
+
+  <div class="camera-container">
+    <video id="video" autoplay playsinline muted></video>
+    <canvas id="photoCanvas"></canvas>
+  </div>
+
+  <div class="controls">
+    <button id="captureBtn">撮影</button>
+    <button id="undoBtn" disabled>1つ戻る</button>
+    <button id="resetBtn" disabled>リセット</button>
+    <span id="count">0 個</span>
+  </div>
+
+  <div class="slider-control">
+    <label for="sizeSlider">マーカーサイズ:</label>
+    <input type="range" id="sizeSlider" min="5" max="50" value="20">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
